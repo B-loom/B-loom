@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Bloom. Je code de petits programmes pour le fun.">
+  <title>Bloom — je code de petits programmes pour le fun</title>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="800" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#FF6FB5"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#60A5FA"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;400 0;0 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="p"><stop offset="0" stop-color="#FF6FB5"/><stop offset="1" stop-color="#FF6FB5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="l"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .in { opacity:0; animation: in 1s ease-out forwards; }
+    @keyframes in { from { opacity:0; transform: translateY(14px) } to { opacity:1; transform:none } }
+    .petal { animation: fall linear infinite; }
+    @keyframes fall { from { transform: translate(0,-30px) rotate(0deg) } to { transform: translate(60px,330px) rotate(360deg) } }
+  </style>
+  <g opacity=".30">
+    <ellipse cx="480" cy="160" rx="260" ry="130" fill="url(#p)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;50 -10;0 0" dur="13s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="720" cy="150" rx="260" ry="130" fill="url(#l)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-50 10;0 0" dur="11s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <g fill="#FF9CCB" opacity=".55">
+    <ellipse class="petal" style="animation-duration:9s" cx="180" cy="0" rx="7" ry="4"/>
+    <ellipse class="petal" style="animation-duration:12s;animation-delay:-4s" cx="330" cy="0" rx="6" ry="3.5"/>
+    <ellipse class="petal" style="animation-duration:10s;animation-delay:-7s" cx="880" cy="0" rx="7" ry="4"/>
+    <ellipse class="petal" style="animation-duration:14s;animation-delay:-2s" cx="1030" cy="0" rx="5" ry="3"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif">
+    <text class="in" x="600" y="82" font-size="24" font-weight="600" fill="#a1a1aa">Salut, moi c’est</text>
+    <text class="in" style="animation-delay:.15s" x="600" y="190" font-size="118" font-weight="800" letter-spacing="-4" fill="url(#g)">Bloom.</text>
+    <text class="in" style="animation-delay:.6s" x="600" y="252" font-size="27" font-weight="600" fill="#f4f4f5">Je code de petits programmes pour le fun<tspan fill="#c4b5fd"> (avec Claude).</tspan></text>
+  </g>
+</svg>

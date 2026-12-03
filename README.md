@@ -1,69 +1,59 @@
-<!-- 🌸 README de profil — B-loom · chaque visuel existe en sombre et en clair, GitHub choisit selon ton thème -->
+<img src="assets/galaxy.svg" width="100%" alt="B-loom, en orbite autour de petits projets"/>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"/>
-    <img src="assets/header-light.svg" width="100%" alt="Salut, moi c'est Bloom. Je code de petits programmes pour le fun (avec Claude)."/>
-  </picture>
-</p>
+### 🛰️ Message reçu
 
-<p align="center">
-  <a href="https://b-loom.github.io/"><b>Mon site</b></a> ↗ &nbsp;·&nbsp;
-  <a href="https://github.com/B-loom/Voidcord"><b>Voidcord</b></a> ↗ &nbsp;·&nbsp;
-  <a href="https://github.com/B-loom/wallpaper-studio"><b>Wallpaper Studio</b></a> ↗ &nbsp;·&nbsp;
-  <b>France 🇫🇷</b>
-</p>
+> Salut ! Je suis **Bloom**, je suis français, et je code de petits programmes pour le fun, avec **Claude**.
+> Discord, Windows, Switch, Roblox : si une idée passe en orbite, je la construis.
 
-<br/>
+### 🪐 Mon système solaire
 
-<h3 align="center">Des projets. Faits pour le plaisir. 🌸</h3>
-<p align="center">
-  Des outils pour Discord, Windows, la Switch et Roblox.<br/>
-  Des idées qui me passent par la tête, construites avec <b>Claude</b>.
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌑 <a href="https://github.com/B-loom/Voidcord">Voidcord</a></h4>
+      Client Discord de bureau : tous tes comptes et tes bots dans une seule appli.<br/>
+      <sub>TypeScript · aussi en <a href="https://github.com/B-loom/Voidcord-Apk">APK</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌌 <a href="https://github.com/B-loom/wallpaper-studio">Wallpaper Studio</a></h4>
+      Fonds d'écran animés derrière les icônes Windows, avec planning jour/nuit.<br/>
+      <sub>Python</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎮 <a href="https://github.com/B-loom/Switch-Themes-Studio">Switch Themes Studio</a></h4>
+      Crée tes propres thèmes Switch (.nxtheme) pour NXThemes Installer.<br/>
+      <sub>JavaScript · appli Windows + site</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🚀 <a href="https://github.com/B-loom/Multi-Manager-Roblox">Multi-Manager Roblox</a></h4>
+      Plusieurs clients Roblox côte à côte, un compte par fenêtre. Édition Galaxy.<br/>
+      <sub>C#</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/B-loom/discord-bot-client-web">Discord Bot Client Web</a></h4>
+      Pilote ton bot Discord depuis le navigateur, sans extension ni serveur.<br/>
+      <sub>JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>✨ <a href="https://b-loom.github.io/">b-loom.github.io</a></h4>
+      Ma page perso, qui lit mes projets GitHub à chaque ouverture.<br/>
+      <sub>HTML</sub>
+    </td>
+  </tr>
+</table>
 
-<br/>
+### ☄️ Carburant
 
-<p align="center">
-  💬 <a href="https://github.com/B-loom/Voidcord"><b>Voidcord</b></a><br/>
-  <sub>Client Discord de bureau qui réunit tes comptes et tes bots dans une seule application. Existe aussi en <a href="https://github.com/B-loom/Voidcord-Apk">APK</a>.</sub>
-</p>
-<p align="center">
-  🖼️ <a href="https://github.com/B-loom/wallpaper-studio"><b>Wallpaper Studio</b></a><br/>
-  <sub>Fonds d'écran animés pour Windows : vidéo, GIF, images et web, derrière les icônes, avec planning jour/nuit.</sub>
-</p>
-<p align="center">
-  🎮 <a href="https://github.com/B-loom/Switch-Themes-Studio"><b>Switch Themes Studio</b></a><br/>
-  <sub>Crée des thèmes Nintendo Switch (.nxtheme) pour NXThemes Installer : appli Windows et site web.</sub>
-</p>
-<p align="center">
-  🧱 <a href="https://github.com/B-loom/Multi-Manager-Roblox"><b>Multi-Manager Roblox</b></a><br/>
-  <sub>Plusieurs clients Roblox côte à côte, chacun connecté avec un compte différent.</sub>
-</p>
-<p align="center">
-  🤖 <a href="https://github.com/B-loom/discord-bot-client-web"><b>Discord Bot Client Web</b></a><br/>
-  <sub>Client Discord pour bot dans le navigateur : connexion au Gateway avec un token, sans extension ni serveur.</sub>
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=for-the-badge&logo=typescript&logoColor=c4b5fd)
+![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=for-the-badge&logo=javascript&logoColor=c4b5fd)
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=c4b5fd)
+![C#](https://img.shields.io/badge/C%23-1e1b4b?style=for-the-badge&logo=dotnet&logoColor=c4b5fd)
+![HTML](https://img.shields.io/badge/HTML-1e1b4b?style=for-the-badge&logo=html5&logoColor=c4b5fd)
+![Discord](https://img.shields.io/badge/Discord-1e1b4b?style=for-the-badge&logo=discord&logoColor=c4b5fd)
+![Claude](https://img.shields.io/badge/Claude-1e1b4b?style=for-the-badge&logo=claude&logoColor=c4b5fd)
 
-<br/>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ccs%2Chtml%2Ccss%2Cnodejs%2Cdiscord%2Cgit%2Cvscode&theme=dark"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ccs%2Chtml%2Ccss%2Cnodejs%2Cdiscord%2Cgit%2Cvscode&theme=light"/>
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ccs%2Chtml%2Ccss%2Cnodejs%2Cdiscord%2Cgit%2Cvscode&theme=light" alt="TypeScript, JavaScript, Python, C#, HTML, CSS, Node.js, Discord, Git, VS Code"/>
-  </picture>
-</p>
-
-<br/>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/B-loom/B-loom/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/B-loom/B-loom/output/snake-light.svg"/>
-    <img src="https://raw.githubusercontent.com/B-loom/B-loom/output/snake-light.svg" width="100%" alt="Un serpent qui mange mon graphe de contributions"/>
-  </picture>
-</p>
-
-<p align="center"><sub>Fait en France 🇫🇷 &nbsp;·&nbsp; codé pour le fun, avec Claude</sub></p>
+<img src="assets/footer.svg" width="100%" alt="Fin de transmission"/>

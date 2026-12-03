@@ -1,0 +1,42 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # snake files live in assets/ on main, so relative links work even while the repo is private
+      - name: Snake from the contribution graph
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#F0ABFC&color_dots=#161b22,#2e1065,#5b21b6,#8b5cf6,#c4b5fd
+            assets/snake-light.svg?color_snake=#7C3AED&color_dots=#ebedf0,#ede9fe,#c4b5fd,#8b5cf6,#5b21b6
+
+      - name: Newest and last updated project cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build.py
+
+      - name: Commit changes
+        run: |
+          git add -A assets README.md
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: refresh profile visuals"
+            git push
+          fi

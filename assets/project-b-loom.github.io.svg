@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="b-loom.github.io">
+  <defs>
+    <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
+    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#A78BFA"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="190" fill="#0b0820"/>
+    <rect width="600" height="190" fill="url(#glow)"/>
+    <circle cx="527" cy="66" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="3.2s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="201" cy="31" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="2.6s" begin="-3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="211" cy="32" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="3.8s" begin="-4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="552" cy="43" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="5.8s" begin="-4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="315" cy="48" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.40;1" dur="4.5s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="494" cy="145" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="5.9s" begin="-3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="235" cy="101" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="4.5s" begin="-4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="309" cy="112" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="5.7s" begin="-3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="75" cy="80" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="2.5s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="289" cy="149" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="4.3s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="115" cy="11" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="4.9s" begin="-2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="162" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="4.5s" begin="-1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="586" cy="51" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.7s" begin="-0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="478" cy="175" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="5.5s" begin="-1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="147" cy="8" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.5s" begin="-1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="189" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="3.1s" begin="-4.3s" repeatCount="indefinite"/></circle>
+    <circle cx="292" cy="130" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="3.9s" begin="-0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="99" cy="132" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.2s" begin="-3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="509" cy="163" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="3.4s" begin="-1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="114" cy="122" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" begin="-1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="51" cy="53" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.7s" begin="-0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="411" cy="107" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="4.7s" begin="-1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="498" cy="84" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="3.9s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="492" cy="57" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="4.3s" begin="-0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="18" cy="40" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="4.9s" begin="-0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="271" cy="140" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="2.3s" begin="-1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="569" cy="169" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="4.4s" begin="-2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="277" cy="162" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="4.9s" begin="-3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="61" cy="100" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="4.7s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="255" cy="187" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="2.4s" begin="-2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="398" cy="131" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="2.8s" begin="-1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="201" cy="173" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="6.0s" begin="-2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="275" cy="80" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="5.3s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="40" cy="153" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="3.9s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="154" cy="82" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="3.3s" begin="-2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="25" cy="188" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="3.5s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="584" cy="85" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="2.8s" begin="-2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="599" cy="183" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="4.3s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="94" cy="9" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="2.2s" begin="-0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="278" cy="12" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="2.7s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <g transform="translate(520 78)">
+      <circle r="34" fill="url(#pl)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="7.5s" repeatCount="indefinite"/></circle>
+      <ellipse rx="56" ry="11" fill="none" stroke="#A78BFA" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
+    </g>
+    <rect x=".5" y=".5" width="599" height="189" rx="16" fill="none" stroke="#2e2758"/>
+    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#A78BFA">HTML</text>
+    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">b-loom.github.io</text>
+    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">my little site. it pulls my github projects</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">every time you open it.</text>
+    <circle cx="40" cy="165" r="5" fill="#E34C26"/>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">HTML</text>
+  </g>
+</svg>

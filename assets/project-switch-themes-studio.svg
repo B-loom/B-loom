@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Switch Themes Studio">
+  <defs>
+    <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
+    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#F472B6" stop-opacity=".35"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#F472B6"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="190" fill="#0b0820"/>
+    <rect width="600" height="190" fill="url(#glow)"/>
+    <circle cx="89" cy="117" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="4.4s" begin="-1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="370" cy="108" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="4.5s" begin="-2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="528" cy="140" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.5s" begin="-4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="414" cy="116" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="2.9s" begin="-2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="87" cy="118" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="3.0s" begin="-0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="131" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="3.7s" begin="-2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="545" cy="32" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="4.5s" begin="-2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="335" cy="84" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="5.3s" begin="-3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="282" cy="180" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="5.5s" begin="-3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="234" cy="141" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="4.5s" begin="-2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="584" cy="100" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="5.8s" begin="-0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="43" cy="163" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="3.0s" begin="-3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="564" cy="40" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="2.9s" begin="-2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="86" cy="91" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="3.6s" begin="-0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="71" cy="29" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="4.9s" begin="-2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="146" cy="36" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="2.8s" begin="-2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="484" cy="158" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="4.6s" begin="-1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="56" cy="32" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="5.3s" begin="-4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="552" cy="89" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="2.9s" begin="-3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="421" cy="175" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="4.6s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="502" cy="52" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="5.5s" begin="-0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="113" cy="180" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="4.4s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="528" cy="182" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="5.7s" begin="-2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="149" cy="26" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="3.1s" begin="-2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="555" cy="92" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="5.0s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="575" cy="6" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="4.4s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="164" cy="172" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="5.8s" begin="-2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="48" cy="132" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="4.6s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="91" cy="13" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="2.9s" begin="-4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="81" cy="64" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="5.9s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="39" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="3.4s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="416" cy="17" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="6.0s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="271" cy="189" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.40;1" dur="4.1s" begin="-4.9s" repeatCount="indefinite"/></circle>
+    <circle cx="34" cy="90" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="3.8s" begin="-2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="228" cy="154" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="3.3s" begin="-4.0s" repeatCount="indefinite"/></circle>
+    <circle cx="446" cy="155" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="5.4s" begin="-3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="170" cy="16" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.6s" begin="-1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="443" cy="177" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.16;1" dur="2.7s" begin="-1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="408" cy="156" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="5.9s" begin="-4.9s" repeatCount="indefinite"/></circle>
+    <circle cx="264" cy="175" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="4.3s" begin="-0.9s" repeatCount="indefinite"/></circle>
+    <g transform="translate(520 78)">
+      <circle r="34" fill="url(#pl)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.2s" repeatCount="indefinite"/></circle>
+      <ellipse rx="56" ry="11" fill="none" stroke="#F472B6" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
+    </g>
+    <rect x=".5" y=".5" width="599" height="189" rx="16" fill="none" stroke="#2e2758"/>
+    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#F472B6">JAVASCRIPT</text>
+    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">Switch Themes Studio</text>
+    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">make your own nintendo switch themes</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">(.nxtheme). windows app + website.</text>
+    <circle cx="40" cy="165" r="5" fill="#F1E05A"/>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">JavaScript</text>
+  </g>
+</svg>

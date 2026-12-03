@@ -1,59 +1,52 @@
-<img src="assets/galaxy.svg" width="100%" alt="B-loom, en orbite autour de petits projets"/>
+<!-- visuals are built by scripts/build.py, the LATEST block and the snake are refreshed by .github/workflows/profile.yml -->
 
-### 🛰️ Message reçu
+<img src="assets/banner.svg" width="100%" alt="hey, i'm Bloom. small apps, made for fun."/>
 
-> Salut ! Je suis **Bloom**, je suis français, et je code de petits programmes pour le fun, avec **Claude**.
-> Discord, Windows, Switch, Roblox : si une idée passe en orbite, je la construis.
+<br/>
 
-### 🪐 Mon système solaire
+i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exist: discord clients, wallpapers, switch themes, roblox tools. i code with claude.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌑 <a href="https://github.com/B-loom/Voidcord">Voidcord</a></h4>
-      Client Discord de bureau : tous tes comptes et tes bots dans une seule appli.<br/>
-      <sub>TypeScript · aussi en <a href="https://github.com/B-loom/Voidcord-Apk">APK</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌌 <a href="https://github.com/B-loom/wallpaper-studio">Wallpaper Studio</a></h4>
-      Fonds d'écran animés derrière les icônes Windows, avec planning jour/nuit.<br/>
-      <sub>Python</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎮 <a href="https://github.com/B-loom/Switch-Themes-Studio">Switch Themes Studio</a></h4>
-      Crée tes propres thèmes Switch (.nxtheme) pour NXThemes Installer.<br/>
-      <sub>JavaScript · appli Windows + site</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🚀 <a href="https://github.com/B-loom/Multi-Manager-Roblox">Multi-Manager Roblox</a></h4>
-      Plusieurs clients Roblox côte à côte, un compte par fenêtre. Édition Galaxy.<br/>
-      <sub>C#</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/B-loom/discord-bot-client-web">Discord Bot Client Web</a></h4>
-      Pilote ton bot Discord depuis le navigateur, sans extension ni serveur.<br/>
-      <sub>JavaScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>✨ <a href="https://b-loom.github.io/">b-loom.github.io</a></h4>
-      Ma page perso, qui lit mes projets GitHub à chaque ouverture.<br/>
-      <sub>HTML</sub>
-    </td>
-  </tr>
-</table>
+<br/>
 
-### ☄️ Carburant
+#### lately
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=for-the-badge&logo=typescript&logoColor=c4b5fd)
-![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=for-the-badge&logo=javascript&logoColor=c4b5fd)
-![Python](https://img.shields.io/badge/Python-1e1b4b?style=for-the-badge&logo=python&logoColor=c4b5fd)
-![C#](https://img.shields.io/badge/C%23-1e1b4b?style=for-the-badge&logo=dotnet&logoColor=c4b5fd)
-![HTML](https://img.shields.io/badge/HTML-1e1b4b?style=for-the-badge&logo=html5&logoColor=c4b5fd)
-![Discord](https://img.shields.io/badge/Discord-1e1b4b?style=for-the-badge&logo=discord&logoColor=c4b5fd)
-![Claude](https://img.shields.io/badge/Claude-1e1b4b?style=for-the-badge&logo=claude&logoColor=c4b5fd)
+<!-- LATEST:START -->
+<a href="https://github.com/B-loom/Switch-Themes-Studio"><img src="assets/latest-new.svg" width="49%" alt="newest project: Switch-Themes-Studio"/></a>
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/latest-updated.svg" width="49%" alt="last updated: Voidcord"/></a>
+<!-- LATEST:END -->
 
-<img src="assets/footer.svg" width="100%" alt="Fin de transmission"/>
+#### projects
+
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg" width="49%" alt="Voidcord"/></a>
+<a href="https://github.com/B-loom/wallpaper-studio"><img src="assets/project-wallpaper-studio.svg" width="49%" alt="Wallpaper Studio"/></a>
+<a href="https://github.com/B-loom/Switch-Themes-Studio"><img src="assets/project-switch-themes-studio.svg" width="49%" alt="Switch Themes Studio"/></a>
+<a href="https://github.com/B-loom/Multi-Manager-Roblox"><img src="assets/project-multi-manager-roblox.svg" width="49%" alt="Multi-Manager Roblox"/></a>
+<a href="https://github.com/B-loom/discord-bot-client-web"><img src="assets/project-discord-bot-client-web.svg" width="49%" alt="Bot Client Web"/></a>
+<a href="https://b-loom.github.io/"><img src="assets/project-b-loom.github.io.svg" width="49%" alt="b-loom.github.io"/></a>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg"/>
+  <img src="assets/snake-light.svg" width="100%" alt="a snake eating my contribution graph"/>
+</picture>
+
+<details>
+<summary><b>🇫🇷 en français</b></summary>
+<br/>
+
+moi c'est bloom, je suis français. je code de petits programmes pour le fun, surtout des trucs que j'avais envie d'avoir : des clients discord, des fonds d'écran, des thèmes switch, des outils roblox. je code avec claude.
+
+- [Voidcord](https://github.com/B-loom/Voidcord) : tous tes comptes et bots discord dans une seule appli de bureau (il y a aussi un [apk](https://github.com/B-loom/Voidcord-Apk))
+- [Wallpaper Studio](https://github.com/B-loom/wallpaper-studio) : fonds d'écran animés derrière les icônes windows, avec planning jour/nuit
+- [Switch Themes Studio](https://github.com/B-loom/Switch-Themes-Studio) : crée tes thèmes nintendo switch (.nxtheme), appli windows + site
+- [Multi-Manager Roblox](https://github.com/B-loom/Multi-Manager-Roblox) : plusieurs clients roblox côte à côte, un compte chacun
+- [Bot Client Web](https://github.com/B-loom/discord-bot-client-web) : pilote ton bot discord depuis le navigateur, sans extension ni serveur
+- [b-loom.github.io](https://b-loom.github.io/) : mon petit site, qui lit mes projets github à chaque ouverture
+
+</details>
+
+<br/>
+
+<img src="assets/footer.svg" width="100%" alt="thanks for stopping by"/>

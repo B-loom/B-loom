@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Voidcord">
+  <defs>
+    <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
+    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#8B5CF6"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="190" fill="#0b0820"/>
+    <rect width="600" height="190" fill="url(#glow)"/>
+    <circle cx="87" cy="86" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="4.9s" begin="-2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="480" cy="101" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="2.2s" begin="-4.7s" repeatCount="indefinite"/></circle>
+    <circle cx="568" cy="64" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="2.8s" begin="-0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="113" cy="66" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="2.8s" begin="-4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="333" cy="171" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="4.6s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="3" cy="75" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.8s" begin="-4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="548" cy="45" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="5.6s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="332" cy="184" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="5.1s" begin="-2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="174" cy="112" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="5.4s" begin="-1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="145" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="4.6s" begin="-1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="508" cy="173" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="4.1s" begin="-2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="350" cy="28" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="2.7s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="424" cy="23" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="2.9s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="373" cy="124" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="3.3s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="68" cy="37" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="2.8s" begin="-1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="562" cy="76" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="4.6s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="327" cy="133" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="5.5s" begin="-0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="119" cy="47" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="4.6s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="40" cy="180" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="3.9s" begin="-1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="273" cy="37" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.6s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="248" cy="177" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.40;1" dur="3.6s" begin="-1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="426" cy="36" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="3.1s" begin="-1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="183" cy="178" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.9s" begin="-0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="48" cy="57" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="5.4s" begin="-4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="212" cy="128" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="2.7s" begin="-4.9s" repeatCount="indefinite"/></circle>
+    <circle cx="14" cy="117" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="-4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="2" cy="140" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="2.7s" begin="-1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="268" cy="40" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="4.2s" begin="-1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="375" cy="120" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="4.3s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="164" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="3.6s" begin="-2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="425" cy="164" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.16;1" dur="3.8s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="93" cy="20" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="2.4s" begin="-2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="580" cy="27" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="2.7s" begin="-4.7s" repeatCount="indefinite"/></circle>
+    <circle cx="442" cy="72" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="5.3s" begin="-4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="70" cy="174" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.1s" begin="-3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="468" cy="66" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.15;1" dur="4.0s" begin="-2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="75" cy="120" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="4.0s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="29" cy="172" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="2.1s" begin="-2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="578" cy="146" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.16;1" dur="4.3s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="592" cy="2" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="2.5s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <g transform="translate(520 78)">
+      <circle r="34" fill="url(#pl)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.9s" repeatCount="indefinite"/></circle>
+      <ellipse rx="56" ry="11" fill="none" stroke="#8B5CF6" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
+    </g>
+    <rect x=".5" y=".5" width="599" height="189" rx="16" fill="none" stroke="#2e2758"/>
+    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#8B5CF6">TYPESCRIPT</text>
+    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">Voidcord</text>
+    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">all your discord accounts and bots in one</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">desktop app. there's an apk too.</text>
+    <circle cx="40" cy="165" r="5" fill="#3178C6"/>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">TypeScript</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Bot Client Web">
+  <defs>
+    <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
+    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#34D399" stop-opacity=".35"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#34D399"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="190" fill="#0b0820"/>
+    <rect width="600" height="190" fill="url(#glow)"/>
+    <circle cx="576" cy="166" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="3.3s" begin="-3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="484" cy="3" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="2.5s" begin="-3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="198" cy="123" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="3.6s" begin="-1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="373" cy="119" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="4.1s" begin="-1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="108" cy="108" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="5.2s" begin="-4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="151" cy="79" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="6.0s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="504" cy="8" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="4.2s" begin="-3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="548" cy="189" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="2.2s" begin="-1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="87" cy="30" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="2.6s" begin="-0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="488" cy="46" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="4.9s" begin="-3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="328" cy="102" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="5.4s" begin="-3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="515" cy="169" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="4.1s" begin="-3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="347" cy="5" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.20;1" dur="3.9s" begin="-2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="56" cy="110" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="4.4s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="339" cy="182" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="2.0s" begin="-3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="127" cy="31" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="2.3s" begin="-1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="138" cy="47" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="2.8s" begin="-0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="304" cy="44" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.8s" begin="-2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="43" cy="168" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="4.2s" begin="-4.7s" repeatCount="indefinite"/></circle>
+    <circle cx="297" cy="75" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="5.1s" begin="-3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="165" cy="171" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="5.1s" begin="-4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="276" cy="2" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="2.1s" begin="-1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="529" cy="7" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="5.2s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="411" cy="128" r="0.4" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="2.5s" begin="-4.0s" repeatCount="indefinite"/></circle>
+    <circle cx="294" cy="70" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="2.3s" begin="-0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="194" cy="59" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="5.9s" begin="-3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="577" cy="117" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.6s" begin="-2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="86" cy="177" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="2.9s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="148" cy="156" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="4.3s" begin="-0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="143" cy="6" r="1.1" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="4.9s" begin="-0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="171" cy="115" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="5.6s" begin="-1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="4" cy="134" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.1s" begin="-2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="366" cy="46" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="4.6s" begin="-4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="570" cy="99" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="4.1s" begin="-3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="557" cy="89" r="0.7" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="3.9s" begin="-0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="271" cy="51" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" begin="-1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="154" r="1.0" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="5.8s" begin="-4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="491" cy="103" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="2.1s" begin="-0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="32" cy="97" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="5.2s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="567" cy="53" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.3s" begin="-3.5s" repeatCount="indefinite"/></circle>
+    <g transform="translate(520 78)">
+      <circle r="34" fill="url(#pl)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.2s" repeatCount="indefinite"/></circle>
+      <ellipse rx="56" ry="11" fill="none" stroke="#34D399" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
+    </g>
+    <rect x=".5" y=".5" width="599" height="189" rx="16" fill="none" stroke="#2e2758"/>
+    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#34D399">JAVASCRIPT</text>
+    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">Bot Client Web</text>
+    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">drive your discord bot from the browser. no</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">extension, no server.</text>
+    <circle cx="40" cy="165" r="5" fill="#F1E05A"/>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">JavaScript</text>
+  </g>
+</svg>

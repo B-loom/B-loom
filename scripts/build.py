@@ -1,6 +1,7 @@
 """Builds every visual of the profile README.
 
 Static: banner and footer.
+Live: a browser window showing the website with the latest projects (SITE block),
 Live, read from the GitHub API on every run (public repos only, minus HIDDEN):
 - "newest project" and "last updated" cards (LATEST block of README.md),
 - one card per project, most recently pushed first (PROJECTS block),
@@ -10,6 +11,7 @@ STYLE only overrides how a known repo is shown.
 
 Run from the repo root: python scripts/build.py
 """
+import base64
 import datetime
 import hashlib
 import json
@@ -211,6 +213,83 @@ def write(name, svg):
         f.write(svg)
 
 
+SITE_URL = f"https://{OWNER.lower()}.github.io/"
+
+
+def site_window(repos):
+    """A browser window showing a small copy of the website, with the four most recently pushed projects."""
+    rng = random.Random("site")
+    # an SVG shown through <img> cannot load other files, so the avatar is embedded
+    with urllib.request.urlopen(f"https://github.com/{OWNER}.png?size=176", timeout=30) as r:
+        avatar = f"data:{r.headers.get_content_type()};base64,{base64.b64encode(r.read()).decode()}"
+    host = SITE_URL.split("//")[1].rstrip("/")
+    minis = []
+    for i, repo in enumerate(repos[:4]):
+        title, en, _, colour = style(repo)
+        x, y = 668 + (i % 2) * 248, 168 + (i // 2) * 128
+        line = wrap(en, 30, 2)
+        text = "".join(f'<text x="{x + 20}" y="{y + 62 + j * 19}" font-family="{FONT}" font-size="13" fill="#a09bc4">{escape(r)}</text>' for j, r in enumerate(line))
+        lang = repo["language"] or ""
+        minis.append(f'''<g class="in" style="animation-delay:{.3 + i * .15:.2f}s">
+      <rect x="{x}" y="{y}" width="232" height="112" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="{x + 206}" cy="{y + 24}" r="9" fill="{colour}" opacity=".9"/>
+      <text x="{x + 20}" y="{y + 32}" font-family="{FONT}" font-size="16" font-weight="700" fill="#b49dff">{escape(title)}</text>
+      {text}
+      <circle cx="{x + 24}" cy="{y + 96}" r="4" fill="{LANG_COLOURS.get(lang, "#8B8BA8")}"/>
+      <text x="{x + 34}" y="{y + 100}" font-family="{FONT}" font-size="11" fill="#7d78a3">{escape(lang or "project")}</text>
+    </g>''')
+    cards = "\n    ".join(minis)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="my website, {host}">
+  <title>{host}</title>
+  <defs>
+    <clipPath id="win"><rect x="20" y="20" width="1160" height="430" rx="18"/></clipPath>
+    <radialGradient id="a" cx="15%" cy="0%" r="60%"><stop offset="0" stop-color="#7e4dff" stop-opacity=".42"/><stop offset="1" stop-color="#7e4dff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx="85%" cy="10%" r="55%"><stop offset="0" stop-color="#3860ff" stop-opacity=".32"/><stop offset="1" stop-color="#3860ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="c" cx="60%" cy="100%" r="50%"><stop offset="0" stop-color="#ff4dbe" stop-opacity=".2"/><stop offset="1" stop-color="#ff4dbe" stop-opacity="0"/></radialGradient>
+    <linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b49dff"/><stop offset="1" stop-color="#3860ff"/></linearGradient>
+    <linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9bbff"/></linearGradient>
+  </defs>
+  <style>
+    .in {{ opacity:0; animation: in .9s ease-out forwards; }}
+    @keyframes in {{ from {{ opacity:0; transform: translateY(10px) }} to {{ opacity:1; transform:none }} }}
+    .caret {{ animation: blink 1.1s steps(1) infinite; }}
+    @keyframes blink {{ 50% {{ opacity:0 }} }}
+  </style>
+  <rect x="20" y="20" width="1160" height="430" rx="18" fill="#07060f"/>
+  <g clip-path="url(#win)">
+    <rect x="20" y="20" width="1160" height="430" fill="url(#a)"/>
+    <rect x="20" y="20" width="1160" height="430" fill="url(#b)"/>
+    <rect x="20" y="20" width="1160" height="430" fill="url(#c)"/>
+    {stars(rng, 1200, 470, 90, 1.3)}
+    <rect x="20" y="20" width="1160" height="52" fill="#0d0b1c" fill-opacity=".92"/>
+    <line x1="20" y1="72" x2="1180" y2="72" stroke="#ffffff" stroke-opacity=".08"/>
+    <circle cx="50" cy="46" r="7" fill="#ff5f57"/><circle cx="74" cy="46" r="7" fill="#febc2e"/><circle cx="98" cy="46" r="7" fill="#28c840"/>
+    <rect x="380" y="31" width="440" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".08"/>
+    <g transform="translate(404 39)" fill="none" stroke="#a09bc4" stroke-width="1.6"><rect x="0" y="6" width="11" height="9" rx="2"/><path d="M2.5 6 V3.5 a3 3 0 0 1 6 0 V6"/></g>
+    <text x="426" y="51" font-family="{FONT}" font-size="15" fill="#ece9ff">{host}<tspan class="caret" fill="#b49dff">|</tspan></text>
+
+    <g class="in">
+      <circle cx="140" cy="160" r="47" fill="url(#av)"/>
+      <clipPath id="face"><circle cx="140" cy="160" r="44"/></clipPath>
+      <image href="{avatar}" x="96" y="116" width="88" height="88" clip-path="url(#face)" preserveAspectRatio="xMidYMid slice"/>
+      <text x="96" y="268" font-family="{FONT}" font-size="64" font-weight="800" letter-spacing="-2" fill="url(#h)">Bloom</text>
+      <text x="98" y="306" font-family="{FONT}" font-size="17" fill="#a09bc4">I build tools: Discord clients and bots, Python</text>
+      <text x="98" y="330" font-family="{FONT}" font-size="17" fill="#a09bc4">scripts, and whatever makes my day easier.</text>
+    </g>
+    <g class="in" style="animation-delay:.2s" font-family="{FONT}" font-size="15" font-weight="600">
+      <rect x="98" y="358" width="104" height="40" rx="20" fill="#8b6cff"/><text x="150" y="383" text-anchor="middle" fill="#fff">GitHub</text>
+      <rect x="214" y="358" width="110" height="40" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".18"/><text x="269" y="383" text-anchor="middle" fill="#ece9ff">Discord</text>
+      <rect x="336" y="358" width="116" height="40" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".18"/><text x="394" y="383" text-anchor="middle" fill="#ece9ff">Voidcord</text>
+    </g>
+
+    <text x="668" y="142" font-family="{FONT}" font-size="22" font-weight="700" fill="#ece9ff">My projects</text>
+    {cards}
+  </g>
+  <rect x="20.5" y="20.5" width="1159" height="429" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>
+'''
+
+
 def write_card(file, svg):
     """Write a card and return its <img> URL; the content hash in the URL makes GitHub drop its cached copy."""
     write(file, svg)
@@ -256,6 +335,8 @@ def main():
 
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
+    site = write_card("site.svg", site_window(repos))
+    readme = replace_block(readme, "SITE", f'<a href="{SITE_URL}"><img src="{site}" width="100%" alt="my website: {SITE_URL}"/></a>')
     readme = replace_block(readme, "LATEST", "\n".join(latest))
     readme = replace_block(readme, "PROJECTS", "\n".join(cards))
     readme = replace_block(readme, "FR", "\n".join(french))

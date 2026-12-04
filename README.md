@@ -1,4 +1,4 @@
-<!-- visuals are built by scripts/build.py; LATEST, PROJECTS, FR and the snake are refreshed by .github/workflows/profile.yml -->
+<!-- visuals are built by scripts/build.py; SITE, LATEST, PROJECTS, FR and the snake are refreshed by .github/workflows/profile.yml -->
 
 <img src="assets/banner.svg" width="100%" alt="hey, i'm Bloom. small apps, made for fun."/>
 
@@ -7,6 +7,12 @@
 i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exist: discord clients, wallpapers, switch themes, roblox tools, minecraft. i code with claude.
 
 <br/>
+
+#### my site
+
+<!-- SITE:START -->
+<a href="https://b-loom.github.io/"><img src="assets/site.svg?v=49ee9e6d" width="100%" alt="my website: https://b-loom.github.io/"/></a>
+<!-- SITE:END -->
 
 #### lately
 

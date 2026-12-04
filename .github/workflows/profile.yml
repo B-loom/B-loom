@@ -2,7 +2,8 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes, so a new push or release shows up fast
+    # every 15 minutes, off the :00 and :30 marks that GitHub often skips when busy
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

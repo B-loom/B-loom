@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Switch-Themes-Studio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="YOUlauncher">
   <defs>
     <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
-    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#F472B6" stop-opacity=".35"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
-    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#F472B6"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
+    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#22C55E" stop-opacity=".35"/><stop offset="1" stop-color="#22C55E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#22C55E"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
   </defs>
   <g clip-path="url(#c)">
     <rect width="600" height="190" fill="#0b0820"/>
@@ -49,13 +49,13 @@
     <circle cx="410" cy="58" r="0.9" fill="#fff"><animate attributeName="opacity" values="1;0.40;1" dur="3.4s" begin="-3.8s" repeatCount="indefinite"/></circle>
     <g transform="translate(520 78)">
       <circle r="34" fill="url(#pl)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="7.7s" repeatCount="indefinite"/></circle>
-      <ellipse rx="56" ry="11" fill="none" stroke="#F472B6" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
+      <ellipse rx="56" ry="11" fill="none" stroke="#22C55E" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
     </g>
     <rect x=".5" y=".5" width="599" height="189" rx="16" fill="none" stroke="#2e2758"/>
-    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#F472B6">NEWEST PROJECT</text>
-    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">Switch-Themes-Studio</text>
-    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">Create custom Nintendo Switch themes</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">(.nxtheme) for NXThemes Installer - Windows…</text>
-    <circle cx="40" cy="165" r="5" fill="#F1E05A"/>
-    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">JavaScript · created 11 nov 2026</text>
+    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#22C55E">NEWEST PROJECT</text>
+    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">YOUlauncher</text>
+    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">a minecraft launcher and engine written in</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">rust. windows now, switch and android soon.</text>
+    <circle cx="40" cy="165" r="5" fill="#DEA584"/>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">Rust · created 4 dec 2026</text>
   </g>
 </svg>

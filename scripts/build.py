@@ -1,9 +1,12 @@
 """Builds every visual of the profile README.
 
-Static: banner, footer, one card per pinned project.
-Live: "newest project" and "last updated" cards, read from the GitHub API
-(public repos only, minus the repos in HIDDEN), plus their links in
-README.md between the LATEST markers.
+Static: banner and footer.
+Live, read from the GitHub API on every run (public repos only, minus HIDDEN):
+- "newest project" and "last updated" cards (LATEST block of README.md),
+- one card per project, most recently pushed first (PROJECTS block),
+- the French project list (FR block).
+A new repo gets its card on the next run, using its GitHub description;
+STYLE only overrides how a known repo is shown.
 
 Run from the repo root: python scripts/build.py
 """
@@ -19,23 +22,27 @@ from xml.sax.saxutils import escape
 
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER", "B-loom")
 ASSETS = "assets"
-# repos never shown in the "lately" cards: this profile repo and the website
+# repos never shown on the profile: this profile repo and the website
 HIDDEN = {OWNER.lower(), f"{OWNER.lower()}.github.io"}
 FONT = "'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"
 
-# name, repo, description (max 2 lines), language, planet colour
-PROJECTS = [
-    ("Voidcord", "Voidcord", "all your discord accounts and bots in one desktop app. there's an apk too.", "TypeScript", "#8B5CF6"),
-    ("Wallpaper Studio", "wallpaper-studio", "animated wallpapers behind your windows icons, with a day/night schedule.", "Python", "#38BDF8"),
-    ("Switch Themes Studio", "Switch-Themes-Studio", "make your own nintendo switch themes (.nxtheme). windows app + website.", "JavaScript", "#F472B6"),
-    ("Multi-Manager Roblox", "Multi-Manager-Roblox", "run a bunch of roblox clients side by side, one account each.", "C#", "#F59E0B"),
-    ("Bot Client Web", "discord-bot-client-web", "drive your discord bot from the browser. no extension, no server.", "JavaScript", "#34D399"),
-    ("b-loom.github.io", "B-loom.github.io", "my little site. it pulls my github projects every time you open it.", "HTML", "#A78BFA"),
-]
+# optional per-repo look (key = repo name in lower case): title, english text, french text, planet colour.
+# a repo missing here still gets a card, with its GitHub name and description.
+STYLE = {
+    "youlauncher": ("YOUlauncher", "a minecraft launcher and engine written in rust. windows now, switch and android soon.", "un launcher et un moteur minecraft écrits en rust. windows pour l'instant, switch et android bientôt.", "#22C55E"),
+    "voidcord": ("Voidcord", "all your discord accounts and bots in one desktop app.", "tous tes comptes et bots discord dans une seule appli de bureau.", "#8B5CF6"),
+    "voidcord-apk": ("Voidcord APK", "voidcord on android.", "voidcord sur android.", "#C084FC"),
+    "wallpaper-studio": ("Wallpaper Studio", "animated wallpapers behind your windows icons, with a day/night schedule.", "fonds d'écran animés derrière les icônes windows, avec planning jour/nuit.", "#38BDF8"),
+    "switch-themes-studio": ("Switch Themes Studio", "make your own nintendo switch themes (.nxtheme). windows app + website.", "crée tes thèmes nintendo switch (.nxtheme), appli windows + site.", "#F472B6"),
+    "multi-manager-roblox": ("Multi-Manager Roblox", "run a bunch of roblox clients side by side, one account each.", "plusieurs clients roblox côte à côte, un compte chacun.", "#F59E0B"),
+    "discord-bot-client-web": ("Bot Client Web", "drive your discord bot from the browser. no extension, no server.", "pilote ton bot discord depuis le navigateur, sans extension ni serveur.", "#34D399"),
+}
+PLANETS = ["#8B5CF6", "#38BDF8", "#F472B6", "#F59E0B", "#34D399", "#22C55E", "#C084FC", "#FB7185"]
 
 LANG_COLOURS = {
     "TypeScript": "#3178C6", "JavaScript": "#F1E05A", "Python": "#3572A5",
     "C#": "#178600", "HTML": "#E34C26", "CSS": "#663399", "Lua": "#000080", "Luau": "#00A2FF",
+    "Rust": "#DEA584", "Java": "#B07219", "C++": "#F34B7D", "C": "#555555", "Go": "#00ADD8",
 }
 
 
@@ -189,11 +196,14 @@ def nice_date(iso):
     return f"{d.day} {d.strftime('%b').lower()} {d.year}"
 
 
-def colour_for(repo):
-    for _, name, _, _, colour in PROJECTS:
-        if name.lower() == repo["name"].lower():
-            return colour
-    return "#A78BFA"
+def style(repo):
+    """(title, english text, french text, planet colour) for a repo."""
+    known = STYLE.get(repo["name"].lower())
+    if known:
+        return known
+    desc = repo["description"] or "no description yet."
+    colour = PLANETS[int(hashlib.sha1(repo["name"].encode()).hexdigest(), 16) % len(PLANETS)]
+    return repo["name"], desc, desc, colour
 
 
 def write(name, svg):
@@ -201,35 +211,54 @@ def write(name, svg):
         f.write(svg)
 
 
+def write_card(file, svg):
+    """Write a card and return its <img> URL; the content hash in the URL makes GitHub drop its cached copy."""
+    write(file, svg)
+    return f"assets/{file}?v={hashlib.sha1(svg.encode()).hexdigest()[:8]}"
+
+
+def replace_block(readme, name, body):
+    pattern = rf"<!-- {name}:START -->.*?<!-- {name}:END -->"
+    assert re.search(pattern, readme, flags=re.S), f"{name} markers missing from README.md"
+    return re.sub(pattern, lambda _: f"<!-- {name}:START -->\n{body}\n<!-- {name}:END -->", readme, flags=re.S)
+
+
 def main():
     os.makedirs(ASSETS, exist_ok=True)
     write("banner.svg", banner())
     write("footer.svg", footer())
-    for i, (title, repo, desc, lang, colour) in enumerate(PROJECTS):
-        write(f"project-{repo.lower()}.svg", card(100 + i, lang, title, desc, lang, colour))
 
-    repos = fetch_repos()
+    repos = sorted(fetch_repos(), key=lambda r: r["pushed_at"], reverse=True)
+    meta = {r["name"]: updated_meta(r) for r in repos}
+
     newest = max(repos, key=lambda r: r["created_at"])
-    updated = max(repos, key=lambda r: r["pushed_at"])
-    version = {}
-    for file, label, repo, meta in (
+    updated = repos[0]
+    latest = []
+    for file, label, repo, info in (
         ("latest-new.svg", "newest project", newest, f"created {nice_date(newest['created_at'])}"),
-        ("latest-updated.svg", "last updated", updated, updated_meta(updated)),
+        ("latest-updated.svg", "last updated", updated, meta[updated["name"]]),
     ):
-        svg = card(file, label, repo["name"], repo["description"] or "no description yet.", repo["language"] or "", colour_for(repo), meta)
-        write(file, svg)
-        # same file name every time, so GitHub and browsers keep the old picture: a content hash in the URL makes them fetch the new one
-        version[file] = hashlib.sha1(svg.encode()).hexdigest()[:8]
+        title, en, _, colour = style(repo)
+        url = write_card(file, card(file, label, title, en, repo["language"] or "", colour, info))
+        latest.append(f'<a href="{repo["html_url"]}"><img src="{url}" width="49%" alt="{escape(label)}: {escape(title)}"/></a>')
 
-    block = (
-        "<!-- LATEST:START -->\n"
-        f'<a href="{newest["html_url"]}"><img src="assets/latest-new.svg?v={version["latest-new.svg"]}" width="49%" alt="newest project: {escape(newest["name"])}"/></a>\n'
-        f'<a href="{updated["html_url"]}"><img src="assets/latest-updated.svg?v={version["latest-updated.svg"]}" width="49%" alt="last updated: {escape(updated["name"])}"/></a>\n'
-        "<!-- LATEST:END -->"
-    )
+    # cards of repos that are gone or hidden must not linger
+    for old in os.listdir(ASSETS):
+        if old.startswith("project-") and old.endswith(".svg"):
+            os.remove(os.path.join(ASSETS, old))
+    cards, french = [], []
+    for repo in repos:
+        title, en, fr, colour = style(repo)
+        lang = repo["language"] or ""
+        url = write_card(f"project-{repo['name'].lower()}.svg", card(repo["name"], lang or "project", title, en, lang, colour, meta[repo["name"]]))
+        cards.append(f'<a href="{repo["html_url"]}"><img src="{url}" width="49%" alt="{escape(title)}"/></a>')
+        french.append(f"- [{title}]({repo['html_url']}) : {fr}")
+
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
-    readme = re.sub(r"<!-- LATEST:START -->.*?<!-- LATEST:END -->", lambda _: block, readme, flags=re.S)
+    readme = replace_block(readme, "LATEST", "\n".join(latest))
+    readme = replace_block(readme, "PROJECTS", "\n".join(cards))
+    readme = replace_block(readme, "FR", "\n".join(french))
     with open("README.md", "w", encoding="utf-8", newline="\n") as f:
         f.write(readme)
 

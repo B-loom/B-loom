@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="B-loom.github.io">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Voidcord">
   <defs>
     <clipPath id="c"><rect width="600" height="190" rx="16"/></clipPath>
-    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
-    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#A78BFA"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
+    <radialGradient id="glow" cx="88%" cy="40%" r="55%"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".35" stop-color="#8B5CF6"/><stop offset="1" stop-color="#0b0820"/></radialGradient>
   </defs>
   <g clip-path="url(#c)">
     <rect width="600" height="190" fill="#0b0820"/>
@@ -49,13 +49,13 @@
     <circle cx="10" cy="164" r="0.5" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.7s" begin="-1.2s" repeatCount="indefinite"/></circle>
     <g transform="translate(520 78)">
       <circle r="34" fill="url(#pl)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.0s" repeatCount="indefinite"/></circle>
-      <ellipse rx="56" ry="11" fill="none" stroke="#A78BFA" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
+      <ellipse rx="56" ry="11" fill="none" stroke="#8B5CF6" stroke-opacity=".5" stroke-width="3" transform="rotate(-16)"/>
     </g>
     <rect x=".5" y=".5" width="599" height="189" rx="16" fill="none" stroke="#2e2758"/>
-    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#A78BFA">LAST UPDATED</text>
-    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">B-loom.github.io</text>
-    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">Ma page personnelle, qui lit mes projets sur</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">GitHub à chaque ouverture.</text>
-    <circle cx="40" cy="165" r="5" fill="#F1E05A"/>
-    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">JavaScript · updated 3 dec 2026</text>
+    <text x="34" y="44" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#8B5CF6">LAST UPDATED</text>
+    <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">Voidcord</text>
+    <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">Voidcord — un client Discord de bureau qui</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">réunit tes comptes et tes bots dans une…</text>
+    <circle cx="40" cy="165" r="5" fill="#3178C6"/>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">TypeScript · updated 16 nov 2026</text>
   </g>
 </svg>

@@ -2,7 +2,7 @@
 
 Static: banner, footer, one card per pinned project.
 Live: "newest project" and "last updated" cards, read from the GitHub API
-(public repos only, the profile repo itself left out), plus their links in
+(public repos only, minus the repos in HIDDEN), plus their links in
 README.md between the LATEST markers.
 
 Run from the repo root: python scripts/build.py
@@ -17,6 +17,8 @@ from xml.sax.saxutils import escape
 
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER", "B-loom")
 ASSETS = "assets"
+# repos never shown in the "lately" cards: this profile repo and the website
+HIDDEN = {OWNER.lower(), f"{OWNER.lower()}.github.io"}
 FONT = "'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"
 
 # name, repo, description (max 2 lines), language, planet colour
@@ -157,7 +159,7 @@ def fetch_repos():
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req, timeout=30) as r:
         repos = json.load(r)
-    return [x for x in repos if not x["fork"] and not x["private"] and x["name"].lower() != OWNER.lower()]
+    return [x for x in repos if not x["fork"] and not x["private"] and x["name"].lower() not in HIDDEN]
 
 
 def nice_date(iso):

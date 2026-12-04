@@ -12,7 +12,7 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 
 <!-- LATEST:START -->
 <a href="https://github.com/B-loom/Switch-Themes-Studio"><img src="assets/latest-new.svg?v=ec954b72" width="49%" alt="newest project: Switch-Themes-Studio"/></a>
-<a href="https://github.com/B-loom/Voidcord"><img src="assets/latest-updated.svg?v=7f159505" width="49%" alt="last updated: Voidcord"/></a>
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/latest-updated.svg?v=2ad6c8a8" width="49%" alt="last updated: Voidcord"/></a>
 <!-- LATEST:END -->
 
 #### projects

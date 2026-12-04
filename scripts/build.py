@@ -13,6 +13,7 @@ import json
 import os
 import random
 import re
+import urllib.error
 import urllib.request
 from xml.sax.saxutils import escape
 
@@ -152,15 +153,35 @@ def card(seed, label, title, desc, lang, colour, meta=""):
 '''
 
 
-def fetch_repos():
-    url = f"https://api.github.com/users/{OWNER}/repos?per_page=100&type=owner"
-    req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-readme-build"})
+def api(path):
+    req = urllib.request.Request(f"https://api.github.com{path}", headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-readme-build"})
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req, timeout=30) as r:
-        repos = json.load(r)
+        return json.load(r)
+
+
+def fetch_repos():
+    repos = api(f"/users/{OWNER}/repos?per_page=100&type=owner")
     return [x for x in repos if not x["fork"] and not x["private"] and x["name"].lower() not in HIDDEN]
+
+
+def latest_release(repo):
+    try:
+        return api(f"/repos/{repo['full_name']}/releases/latest")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:  # no release yet
+            return None
+        raise
+
+
+def updated_meta(repo):
+    """'v1.3.2 · released 4 dec 2026' when the last push was a release, else 'updated <date>'."""
+    release = latest_release(repo)
+    if release and release["published_at"][:10] >= repo["pushed_at"][:10]:
+        return f"{release['tag_name']} · released {nice_date(release['published_at'])}"
+    return f"updated {nice_date(repo['pushed_at'])}"
 
 
 def nice_date(iso):
@@ -193,7 +214,7 @@ def main():
     version = {}
     for file, label, repo, meta in (
         ("latest-new.svg", "newest project", newest, f"created {nice_date(newest['created_at'])}"),
-        ("latest-updated.svg", "last updated", updated, f"updated {nice_date(updated['pushed_at'])}"),
+        ("latest-updated.svg", "last updated", updated, updated_meta(updated)),
     ):
         svg = card(file, label, repo["name"], repo["description"] or "no description yet.", repo["language"] or "", colour_for(repo), meta)
         write(file, svg)
@@ -202,8 +223,8 @@ def main():
 
     block = (
         "<!-- LATEST:START -->\n"
-        f'<a href="{newest["html_url"]}"><img src="assets/latest-new.svg?v={version['latest-new.svg']}" width="49%" alt="newest project: {escape(newest["name"])}"/></a>\n'
-        f'<a href="{updated["html_url"]}"><img src="assets/latest-updated.svg?v={version['latest-updated.svg']}" width="49%" alt="last updated: {escape(updated["name"])}"/></a>\n'
+        f'<a href="{newest["html_url"]}"><img src="assets/latest-new.svg?v={version["latest-new.svg"]}" width="49%" alt="newest project: {escape(newest["name"])}"/></a>\n'
+        f'<a href="{updated["html_url"]}"><img src="assets/latest-updated.svg?v={version["latest-updated.svg"]}" width="49%" alt="last updated: {escape(updated["name"])}"/></a>\n'
         "<!-- LATEST:END -->"
     )
     with open("README.md", encoding="utf-8") as f:

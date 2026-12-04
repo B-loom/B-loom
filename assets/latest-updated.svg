@@ -56,6 +56,6 @@
     <text x="34" y="78" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#F5F3FF">Voidcord</text>
     <text x="34" y="108" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">Voidcord — un client Discord de bureau qui</text><text x="34" y="132" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="17" fill="#C9C6E6">réunit tes comptes et tes bots dans une…</text>
     <circle cx="40" cy="165" r="5" fill="#3178C6"/>
-    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">TypeScript · updated 16 nov 2026</text>
+    <text x="52" y="170" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8B87B5">TypeScript · v1.3.2 · released 4 dec 2026</text>
   </g>
 </svg>

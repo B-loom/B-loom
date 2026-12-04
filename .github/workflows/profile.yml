@@ -2,7 +2,7 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
+    - cron: "*/30 * * * *"   # every 30 minutes, so a new push or release shows up fast
   workflow_dispatch:
   push:
     branches: [main]

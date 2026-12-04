@@ -8,6 +8,7 @@ README.md between the LATEST markers.
 Run from the repo root: python scripts/build.py
 """
 import datetime
+import hashlib
 import json
 import os
 import random
@@ -189,16 +190,20 @@ def main():
     repos = fetch_repos()
     newest = max(repos, key=lambda r: r["created_at"])
     updated = max(repos, key=lambda r: r["pushed_at"])
+    version = {}
     for file, label, repo, meta in (
         ("latest-new.svg", "newest project", newest, f"created {nice_date(newest['created_at'])}"),
         ("latest-updated.svg", "last updated", updated, f"updated {nice_date(updated['pushed_at'])}"),
     ):
-        write(file, card(file, label, repo["name"], repo["description"] or "no description yet.", repo["language"] or "", colour_for(repo), meta))
+        svg = card(file, label, repo["name"], repo["description"] or "no description yet.", repo["language"] or "", colour_for(repo), meta)
+        write(file, svg)
+        # same file name every time, so GitHub and browsers keep the old picture: a content hash in the URL makes them fetch the new one
+        version[file] = hashlib.sha1(svg.encode()).hexdigest()[:8]
 
     block = (
         "<!-- LATEST:START -->\n"
-        f'<a href="{newest["html_url"]}"><img src="assets/latest-new.svg" width="49%" alt="newest project: {escape(newest["name"])}"/></a>\n'
-        f'<a href="{updated["html_url"]}"><img src="assets/latest-updated.svg" width="49%" alt="last updated: {escape(updated["name"])}"/></a>\n'
+        f'<a href="{newest["html_url"]}"><img src="assets/latest-new.svg?v={version['latest-new.svg']}" width="49%" alt="newest project: {escape(newest["name"])}"/></a>\n'
+        f'<a href="{updated["html_url"]}"><img src="assets/latest-updated.svg?v={version['latest-updated.svg']}" width="49%" alt="last updated: {escape(updated["name"])}"/></a>\n'
         "<!-- LATEST:END -->"
     )
     with open("README.md", encoding="utf-8") as f:

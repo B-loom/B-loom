@@ -18,13 +18,13 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 
 <!-- LATEST:START -->
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-new.svg?v=6d2193da" width="49%" alt="newest project: YOUlauncher"/></a>
-<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-updated.svg?v=69da69c2" width="49%" alt="last updated: YOUlauncher"/></a>
+<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-updated.svg?v=d93fb0f9" width="49%" alt="last updated: YOUlauncher"/></a>
 <!-- LATEST:END -->
 
 #### projects
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=dc9399f3" width="49%" alt="YOUlauncher"/></a>
+<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=56aa9253" width="49%" alt="YOUlauncher"/></a>
 <a href="https://github.com/B-loom/wallpaper-studio"><img src="assets/project-wallpaper-studio.svg?v=464762a0" width="49%" alt="Wallpaper Studio"/></a>
 <a href="https://github.com/B-loom/discord-bot-client-web"><img src="assets/project-discord-bot-client-web.svg?v=fd436d6a" width="49%" alt="Bot Client Web"/></a>
 <a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=505b1d51" width="49%" alt="Voidcord"/></a>

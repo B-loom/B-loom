@@ -133,35 +133,35 @@
     <text x="668" y="142" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ece9ff">My projects</text>
     <g class="in" style="animation-delay:0.30s">
       <rect x="668" y="168" width="232" height="112" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="874" cy="192" r="9" fill="#22C55E" opacity=".9"/>
-      <text x="688" y="200" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">YOUlauncher</text>
-      <text x="688" y="230" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">a minecraft launcher and</text><text x="688" y="249" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">engine written in rust.…</text>
-      <circle cx="692" cy="264" r="4" fill="#DEA584"/>
-      <text x="702" y="268" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">Rust</text>
+      <circle cx="874" cy="192" r="9" fill="#8B5CF6" opacity=".9"/>
+      <text x="688" y="200" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">Voidcord</text>
+      <text x="688" y="230" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">all your discord accounts and</text><text x="688" y="249" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">bots in one desktop app.</text>
+      <circle cx="692" cy="264" r="4" fill="#3178C6"/>
+      <text x="702" y="268" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">TypeScript</text>
     </g>
     <g class="in" style="animation-delay:0.45s">
       <rect x="916" y="168" width="232" height="112" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="1122" cy="192" r="9" fill="#38BDF8" opacity=".9"/>
-      <text x="936" y="200" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">Wallpaper Studio</text>
-      <text x="936" y="230" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">animated wallpapers behind</text><text x="936" y="249" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">your windows icons, with a…</text>
-      <circle cx="940" cy="264" r="4" fill="#3572A5"/>
-      <text x="950" y="268" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">Python</text>
+      <circle cx="1122" cy="192" r="9" fill="#22C55E" opacity=".9"/>
+      <text x="936" y="200" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">YOUlauncher</text>
+      <text x="936" y="230" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">a minecraft launcher and</text><text x="936" y="249" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">engine written in rust.…</text>
+      <circle cx="940" cy="264" r="4" fill="#DEA584"/>
+      <text x="950" y="268" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">Rust</text>
     </g>
     <g class="in" style="animation-delay:0.60s">
       <rect x="668" y="296" width="232" height="112" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="874" cy="320" r="9" fill="#34D399" opacity=".9"/>
-      <text x="688" y="328" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">Bot Client Web</text>
-      <text x="688" y="358" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">drive your discord bot from</text><text x="688" y="377" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">the browser. no extension, no…</text>
-      <circle cx="692" cy="392" r="4" fill="#F1E05A"/>
-      <text x="702" y="396" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">JavaScript</text>
+      <circle cx="874" cy="320" r="9" fill="#38BDF8" opacity=".9"/>
+      <text x="688" y="328" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">Wallpaper Studio</text>
+      <text x="688" y="358" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">animated wallpapers behind</text><text x="688" y="377" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">your windows icons, with a…</text>
+      <circle cx="692" cy="392" r="4" fill="#3572A5"/>
+      <text x="702" y="396" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">Python</text>
     </g>
     <g class="in" style="animation-delay:0.75s">
       <rect x="916" y="296" width="232" height="112" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="1122" cy="320" r="9" fill="#8B5CF6" opacity=".9"/>
-      <text x="936" y="328" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">Voidcord</text>
-      <text x="936" y="358" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">all your discord accounts and</text><text x="936" y="377" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">bots in one desktop app.</text>
-      <circle cx="940" cy="392" r="4" fill="#3178C6"/>
-      <text x="950" y="396" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">TypeScript</text>
+      <circle cx="1122" cy="320" r="9" fill="#34D399" opacity=".9"/>
+      <text x="936" y="328" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#b49dff">Bot Client Web</text>
+      <text x="936" y="358" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">drive your discord bot from</text><text x="936" y="377" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#a09bc4">the browser. no extension, no…</text>
+      <circle cx="940" cy="392" r="4" fill="#F1E05A"/>
+      <text x="950" y="396" font-family="'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#7d78a3">JavaScript</text>
     </g>
   </g>
   <rect x="20.5" y="20.5" width="1159" height="429" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".12"/>

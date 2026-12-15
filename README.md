@@ -18,17 +18,16 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 
 <!-- LATEST:START -->
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-new.svg?v=6d2193da" width="49%" alt="newest project: YOUlauncher"/></a>
-<a href="https://github.com/B-loom/Voidcord"><img src="assets/latest-updated.svg?v=e560df26" width="49%" alt="last updated: Voidcord"/></a>
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/latest-updated.svg?v=bd34be4b" width="49%" alt="last updated: Voidcord"/></a>
 <!-- LATEST:END -->
 
 #### projects
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=9bb4f743" width="49%" alt="Voidcord"/></a>
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=c514caa7" width="49%" alt="Voidcord"/></a>
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=91b0912b" width="49%" alt="YOUlauncher"/></a>
 <a href="https://github.com/B-loom/wallpaper-studio"><img src="assets/project-wallpaper-studio.svg?v=464762a0" width="49%" alt="Wallpaper Studio"/></a>
 <a href="https://github.com/B-loom/discord-bot-client-web"><img src="assets/project-discord-bot-client-web.svg?v=fd436d6a" width="49%" alt="Bot Client Web"/></a>
-<a href="https://github.com/B-loom/Voidcord-Apk"><img src="assets/project-voidcord-apk.svg?v=3b0f00c6" width="49%" alt="Voidcord APK"/></a>
 <a href="https://github.com/B-loom/Switch-Themes-Studio"><img src="assets/project-switch-themes-studio.svg?v=30d3f4dd" width="49%" alt="Switch Themes Studio"/></a>
 <a href="https://github.com/B-loom/Multi-Manager-Roblox"><img src="assets/project-multi-manager-roblox.svg?v=5732bf3d" width="49%" alt="Multi-Manager Roblox"/></a>
 <!-- PROJECTS:END -->
@@ -52,7 +51,6 @@ moi c'est bloom, je suis français. je code de petits programmes pour le fun, su
 - [YOUlauncher](https://github.com/B-loom/YOUlauncher) : un launcher et un moteur minecraft écrits en rust. windows pour l'instant, switch et android bientôt.
 - [Wallpaper Studio](https://github.com/B-loom/wallpaper-studio) : fonds d'écran animés derrière les icônes windows, avec planning jour/nuit.
 - [Bot Client Web](https://github.com/B-loom/discord-bot-client-web) : pilote ton bot discord depuis le navigateur, sans extension ni serveur.
-- [Voidcord APK](https://github.com/B-loom/Voidcord-Apk) : voidcord sur android.
 - [Switch Themes Studio](https://github.com/B-loom/Switch-Themes-Studio) : crée tes thèmes nintendo switch (.nxtheme), appli windows + site.
 - [Multi-Manager Roblox](https://github.com/B-loom/Multi-Manager-Roblox) : plusieurs clients roblox côte à côte, un compte chacun.
 <!-- FR:END -->

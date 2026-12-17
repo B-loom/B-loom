@@ -11,7 +11,7 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 #### my site
 
 <!-- SITE:START -->
-<a href="https://b-loom.github.io/"><img src="assets/site.svg?v=08e46eca" width="100%" alt="my website: https://b-loom.github.io/"/></a>
+<a href="https://b-loom.github.io/"><img src="assets/site.svg?v=a2c13c44" width="100%" alt="my website: https://b-loom.github.io/"/></a>
 <!-- SITE:END -->
 
 #### lately
@@ -26,10 +26,6 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 <!-- PROJECTS:START -->
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=44458222" width="49%" alt="YOUlauncher"/></a>
 <a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=c514caa7" width="49%" alt="Voidcord"/></a>
-<a href="https://github.com/B-loom/wallpaper-studio"><img src="assets/project-wallpaper-studio.svg?v=464762a0" width="49%" alt="Wallpaper Studio"/></a>
-<a href="https://github.com/B-loom/discord-bot-client-web"><img src="assets/project-discord-bot-client-web.svg?v=fd436d6a" width="49%" alt="Bot Client Web"/></a>
-<a href="https://github.com/B-loom/Switch-Themes-Studio"><img src="assets/project-switch-themes-studio.svg?v=30d3f4dd" width="49%" alt="Switch Themes Studio"/></a>
-<a href="https://github.com/B-loom/Multi-Manager-Roblox"><img src="assets/project-multi-manager-roblox.svg?v=5732bf3d" width="49%" alt="Multi-Manager Roblox"/></a>
 <!-- PROJECTS:END -->
 
 <br/>
@@ -49,10 +45,6 @@ moi c'est bloom, je suis français. je code de petits programmes pour le fun, su
 <!-- FR:START -->
 - [YOUlauncher](https://github.com/B-loom/YOUlauncher) : un launcher et un moteur minecraft écrits en rust. windows pour l'instant, switch et android bientôt.
 - [Voidcord](https://github.com/B-loom/Voidcord) : tous tes comptes et bots discord dans une seule appli de bureau.
-- [Wallpaper Studio](https://github.com/B-loom/wallpaper-studio) : fonds d'écran animés derrière les icônes windows, avec planning jour/nuit.
-- [Bot Client Web](https://github.com/B-loom/discord-bot-client-web) : pilote ton bot discord depuis le navigateur, sans extension ni serveur.
-- [Switch Themes Studio](https://github.com/B-loom/Switch-Themes-Studio) : crée tes thèmes nintendo switch (.nxtheme), appli windows + site.
-- [Multi-Manager Roblox](https://github.com/B-loom/Multi-Manager-Roblox) : plusieurs clients roblox côte à côte, un compte chacun.
 <!-- FR:END -->
 
 </details>

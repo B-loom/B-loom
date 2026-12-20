@@ -18,13 +18,13 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 
 <!-- LATEST:START -->
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-new.svg?v=6d2193da" width="49%" alt="newest project: YOUlauncher"/></a>
-<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-updated.svg?v=5e5b7f64" width="49%" alt="last updated: YOUlauncher"/></a>
+<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-updated.svg?v=9ad5cf56" width="49%" alt="last updated: YOUlauncher"/></a>
 <!-- LATEST:END -->
 
 #### projects
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=f6da2220" width="49%" alt="YOUlauncher"/></a>
+<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=ffc4b533" width="49%" alt="YOUlauncher"/></a>
 <a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=c514caa7" width="49%" alt="Voidcord"/></a>
 <!-- PROJECTS:END -->
 

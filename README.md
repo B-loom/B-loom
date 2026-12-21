@@ -51,4 +51,10 @@ moi c'est bloom, je suis français. je code de petits programmes pour le fun, su
 
 <br/>
 
+#### profile views
+
+<img src="https://count.getloli.com/@B-loom?name=B-loom&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="profile view counter"/>
+
+<br/>
+
 <img src="assets/footer.svg" width="100%" alt="thanks for stopping by"/>

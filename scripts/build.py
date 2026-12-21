@@ -31,7 +31,7 @@ FONT = "'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif"
 # optional per-repo look (key = repo name in lower case): title, english text, french text, planet colour.
 # a repo missing here still gets a card, with its GitHub name and description.
 STYLE = {
-    "youlauncher": ("YOUlauncher", "a minecraft launcher and engine written in rust. windows now, switch and android soon.", "un launcher et un moteur minecraft écrits en rust. windows pour l'instant, switch et android bientôt.", "#22C55E"),
+    "youlauncher": ("YOUlauncher", "a minecraft launcher and engine written in rust, for windows, switch and android.", "un launcher et un moteur minecraft écrits en rust, pour windows, switch et android.", "#22C55E"),
     "voidcord": ("Voidcord", "all your discord accounts and bots in one desktop app.", "tous tes comptes et bots discord dans une seule appli de bureau.", "#8B5CF6"),
     "voidcord-apk": ("Voidcord APK", "voidcord on android.", "voidcord sur android.", "#C084FC"),
     "wallpaper-studio": ("Wallpaper Studio", "animated wallpapers behind your windows icons, with a day/night schedule.", "fonds d'écran animés derrière les icônes windows, avec planning jour/nuit.", "#38BDF8"),

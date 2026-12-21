@@ -4,7 +4,7 @@ Static: banner and footer.
 Live: a browser window showing the website with the latest projects (SITE block),
 Live, read from the GitHub API on every run (public repos only, minus HIDDEN):
 - "newest project" and "last updated" cards (LATEST block of README.md),
-- one card per project, most recently pushed first (PROJECTS block),
+- one card per project, most recently updated first (PROJECTS block),
 - the French project list (FR block).
 A new repo gets its card on the next run, using its GitHub description;
 STYLE only overrides how a known repo is shown.
@@ -185,12 +185,15 @@ def latest_release(repo):
         raise
 
 
-def updated_meta(repo):
-    """'v1.3.2 · released 4 dec 2026' when the last push was a release, else 'updated <date>'."""
+def last_update(repo):
+    """(date, card text) of a repo: its latest release, or its last push when it has none.
+
+    A push after a release (a README fix, say) does not count as an update.
+    """
     release = latest_release(repo)
-    if release and release["published_at"][:10] >= repo["pushed_at"][:10]:
-        return f"{release['tag_name']} · released {nice_date(release['published_at'])}"
-    return f"updated {nice_date(repo['pushed_at'])}"
+    if release:
+        return release["published_at"], f"{release['tag_name']} · released {nice_date(release['published_at'])}"
+    return repo["pushed_at"], f"updated {nice_date(repo['pushed_at'])}"
 
 
 def nice_date(iso):
@@ -217,7 +220,7 @@ SITE_URL = f"https://{OWNER.lower()}.github.io/"
 
 
 def site_window(repos):
-    """A browser window showing a small copy of the website, with the four most recently pushed projects."""
+    """A browser window showing a small copy of the website, with the four most recently updated projects."""
     rng = random.Random("site")
     # an SVG shown through <img> cannot load other files, so the avatar is embedded
     with urllib.request.urlopen(f"https://github.com/{OWNER}.png?size=176", timeout=30) as r:
@@ -307,8 +310,10 @@ def main():
     write("banner.svg", banner())
     write("footer.svg", footer())
 
-    repos = sorted(fetch_repos(), key=lambda r: r["pushed_at"], reverse=True)
-    meta = {r["name"]: updated_meta(r) for r in repos}
+    repos = fetch_repos()
+    updates = {r["name"]: last_update(r) for r in repos}
+    repos.sort(key=lambda r: updates[r["name"]][0], reverse=True)
+    meta = {name: text for name, (_, text) in updates.items()}
 
     newest = max(repos, key=lambda r: r["created_at"])
     updated = repos[0]

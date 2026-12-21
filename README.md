@@ -25,7 +25,7 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 
 <!-- PROJECTS:START -->
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=dd6a7fe3" width="49%" alt="YOUlauncher"/></a>
-<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=c514caa7" width="49%" alt="Voidcord"/></a>
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=505b1d51" width="49%" alt="Voidcord"/></a>
 <!-- PROJECTS:END -->
 
 <br/>

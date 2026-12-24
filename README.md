@@ -11,21 +11,21 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 #### my site
 
 <!-- SITE:START -->
-<a href="https://b-loom.github.io/"><img src="assets/site.svg?v=17600664" width="100%" alt="my website: https://b-loom.github.io/"/></a>
+<a href="https://b-loom.github.io/"><img src="assets/site.svg?v=0cc6ac49" width="100%" alt="my website: https://b-loom.github.io/"/></a>
 <!-- SITE:END -->
 
 #### lately
 
 <!-- LATEST:START -->
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-new.svg?v=4fcaa9c2" width="49%" alt="newest project: YOUlauncher"/></a>
-<a href="https://github.com/B-loom/YOUlauncher"><img src="assets/latest-updated.svg?v=5dd8e524" width="49%" alt="last updated: YOUlauncher"/></a>
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/latest-updated.svg?v=bd9f782e" width="49%" alt="last updated: Voidcord"/></a>
 <!-- LATEST:END -->
 
 #### projects
 
 <!-- PROJECTS:START -->
+<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=f296ea20" width="49%" alt="Voidcord"/></a>
 <a href="https://github.com/B-loom/YOUlauncher"><img src="assets/project-youlauncher.svg?v=dd6a7fe3" width="49%" alt="YOUlauncher"/></a>
-<a href="https://github.com/B-loom/Voidcord"><img src="assets/project-voidcord.svg?v=505b1d51" width="49%" alt="Voidcord"/></a>
 <!-- PROJECTS:END -->
 
 <br/>
@@ -43,8 +43,8 @@ i'm bloom, from france. i build small apps for fun, mostly stuff i wanted to exi
 moi c'est bloom, je suis français. je code de petits programmes pour le fun, surtout des trucs que j'avais envie d'avoir : des clients discord, des fonds d'écran, des thèmes switch, des outils roblox, minecraft. je code avec claude.
 
 <!-- FR:START -->
-- [YOUlauncher](https://github.com/B-loom/YOUlauncher) : un launcher et un moteur minecraft écrits en rust, pour windows, switch et android.
 - [Voidcord](https://github.com/B-loom/Voidcord) : tous tes comptes et bots discord dans une seule appli de bureau.
+- [YOUlauncher](https://github.com/B-loom/YOUlauncher) : un launcher et un moteur minecraft écrits en rust, pour windows, switch et android.
 <!-- FR:END -->
 
 </details>
